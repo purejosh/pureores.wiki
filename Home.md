@@ -26,22 +26,22 @@ Mining level determines **which blocks a pickaxe can successfully drop**. It wor
 
 **Vanilla materials are bolded** so they stand out from the modded sets.
 
-| Tool Set | Closest Vanilla Tier | Mining Level | Durability | Mining Speed | Attack Damage | Enchantability | Repair Material |
-|---|---|---|---|---|---|---|---|
-| **Wooden** *(Vanilla)* | — | Wood | 59 | 2.0 | 0.0 | 15 | Planks |
-| **Golden** *(Vanilla)* | — | Wood | 32 | 12.0 | 0.0 | 22 | Gold Ingot |
-| **Stone** *(Vanilla)* | — | Stone | 131 | 4.0 | 1.0 | 5 | Cobblestone |
-| **Iron** *(Vanilla)* | — | Iron | 250 | 6.0 | 2.0 | 14 | Iron Ingot |
-| Moonstone | Iron | Iron | 419 | 6.0 | 2.2 | 16 | Moonstone |
-| Fire Opal | Iron | Iron | 521 | 6.0 | 2.4 | 12 | Fire Opal |
-| Jadeite | Iron | Iron | 636 | 7.0 | 2.4 | 18 | Jadeite |
-| Ametrine | Iron | Iron | 762 | 8.0 | 2.6 | 22 | Ametrine |
-| Chrysoberyl | Iron | Iron | 899 | 7.0 | 2.6 | 22 | Chrysoberyl |
-| Sapphire | Iron → Diamond (bridging) | Iron | 1204 | 8.0 | 2.8 | 14 | Sapphire |
-| **Diamond** *(Vanilla)* | — | Diamond | 1561 | 8.0 | 3.0 | 10 | Diamond |
-| Black Diamond | Diamond | Diamond | 1786 | 10.0 | 3.6 | 12 | Black Diamond |
-| **Netherite** *(Vanilla)* | — | Netherite | 2031 | 9.0 | 4.0 | 15 | Netherite Ingot |
-| Lonsdaleite | Netherite (superior) | Netherite | 2467 | 14.0 | 4.4 | 25 | Lonsdaleite |
+| Tool Set | Mining Level | Durability | Mining Speed | Attack Damage | Enchantability | Repair Material |
+|---|---|---|---|---|---|---|
+| **Wooden** | — | 59 | 2.0 | 0.0 | 15 | Planks |
+| **Golden** | — | 32 | 12.0 | 0.0 | 22 | Gold Ingot |
+| **Stone** | — | 131 | 4.0 | 1.0 | 5 | Cobblestone |
+| **Iron** | — | 250 | 6.0 | 2.0 | 14 | Iron Ingot |
+| Moonstone | Iron | 419 | 6.0 | 2.2 | 16 | Moonstone |
+| Fire Opal | Iron | 521 | 6.0 | 2.4 | 12 | Fire Opal |
+| Jadeite | Iron | 636 | 7.0 | 2.4 | 18 | Jadeite |
+| Ametrine | Iron | 762 | 8.0 | 2.6 | 22 | Ametrine |
+| Chrysoberyl | Iron | 899 | 7.0 | 2.6 | 22 | Chrysoberyl |
+| Sapphire | Iron | 1204 | 8.0 | 2.8 | 14 | Sapphire |
+| **Diamond** | — | 1561 | 8.0 | 3.0 | 10 | Diamond |
+| Black Diamond | Diamond | 1786 | 10.0 | 3.6 | 12 | Black Diamond |
+| **Netherite** | — | 2031 | 9.0 | 4.0 | 15 | Netherite Ingot |
+| Lonsdaleite | Netherite | 2467 | 14.0 | 4.4 | 25 | Lonsdaleite |
 
 *Attack Damage shown is the tool material's attack-damage attribute (added on top of the base weapon damage). Vanilla reference values for the material bonus are Wood 0.0, Gold 0.0, Stone 1.0, Iron 2.0, Diamond 3.0, Netherite 4.0.*
 
