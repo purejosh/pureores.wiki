@@ -1,120 +1,47 @@
 # Miscellaneous Items
 
-Pure Ores adds mineral-themed food items and crafting ingredients alongside its tools, weapons, armor, and blocks.
+Pure Ores adds thirty-two misc items across four families: eight gems, eight dusts, eight gem apples, and eight gem carrots. Each of the mod's eight minerals — moonstone, fire opal, jadeite, ametrine, chrysoberyl, sapphire, black diamond, and lonsdaleite — contributes one item to each family.
 
-## Food and drinks
+Registry names follow the pattern `<mineral>_<family>`, giving `moonstone_apple`, `fire_opal_dust`, `jadeite_carrot`, and so on. Gems are the exception: they use the mineral name alone (`pureores:sapphire`).
 
-Pure Ores includes eight mineral apples and eight mineral carrots.
+## Gems
 
-The mineral apples use Minecraft's vanilla Golden Apple food component. The mineral carrots use Minecraft's vanilla Golden Carrot food component.
+One gem per mineral. Gems are the mod's primary crafting ingredient and the material identity for each mineral's gear.
 
-This means the Pure Ores versions use the same food values and effects as their vanilla counterparts. Their appearance and crafting recipes distinguish them by mineral type.
+**Crafting uses:**
 
-## Mineral apples
+- **Blocks** — 9 gems compress into a gem block; the block unpacks back into 9 gems.
+- **Tools and weapons** — gems craft shovels, pickaxes, axes, hoes, and swords in the vanilla patterns, with sticks as handles.
+- **Armour** — gems craft helmets, chestplates, leggings, and boots in the vanilla armour patterns.
+- **Repair** — gems repair gear of the same mineral, following vanilla's material-based repair rules.
+- **Gem apples** — 8 gems surround a vanilla apple to craft the matching gem apple.
+- **Dust** — 1 gem stonecuts into 4 dust.
 
-All eight mineral apples:
+Gems are also valid beacon payment items, so any of the eight can activate a beacon.
 
-- Use the Golden Apple food component
-- Have the `Rare` item rarity
-- Are associated with one of the eight Pure Ores materials
+## Dusts
 
-| Item | Registry name | Food component | Rarity |
-|---|---|---|---|
-| Moonstone Apple | `pureores:moonstone_apple` | Golden Apple | Rare |
-| Fire Opal Apple | `pureores:fire_opal_apple` | Golden Apple | Rare |
-| Jadeite Apple | `pureores:jadeite_apple` | Golden Apple | Rare |
-| Ametrine Apple | `pureores:ametrine_apple` | Golden Apple | Rare |
-| Chrysoberyl Apple | `pureores:chrysoberyl_apple` | Golden Apple | Rare |
-| Sapphire Apple | `pureores:sapphire_apple` | Golden Apple | Rare |
-| Black Diamond Apple | `pureores:black_diamond_apple` | Golden Apple | Rare |
-| Lonsdaleite Apple | `pureores:lonsdaleite_apple` | Golden Apple | Rare |
+One dust per mineral, distinct from the gem. Dusts are the mod's glass-working ingredient.
 
-### Mineral apple behavior
+**Crafting uses:**
 
-Because these items use Minecraft's Golden Apple food component, they provide the same food value and status effects as a vanilla Golden Apple.
+- **Stained glass** — dust dyes a vanilla glass block into the matching mineral glass.
+- **Stained glass panes** — dust dyes glass panes into the matching mineral pane.
+- **Frosted glass** — dust combines with the matching mineral glass to produce its frosted variant.
+- **Gem carrots** — 8 dusts surround a vanilla carrot to craft the matching gem carrot.
 
-The material name changes the item and its recipe, but does not create a separate food effect for each mineral.
+Dusts come from gems via stonecutter — 1 gem yields 4 dust. There is no furnace or crafting-table conversion; the stonecutter is the only path.
 
-## Mineral carrots
+## Gem apples
 
-All eight mineral carrots use Minecraft's vanilla Golden Carrot food component.
+Eight apples, one per mineral, each crafted from eight gems around a vanilla apple.
 
-| Item | Registry name | Food component | Rarity |
-|---|---|---|---|
-| Moonstone Carrot | `pureores:moonstone_carrot` | Golden Carrot | Common |
-| Fire Opal Carrot | `pureores:fire_opal_carrot` | Golden Carrot | Common |
-| Jadeite Carrot | `pureores:jadeite_carrot` | Golden Carrot | Common |
-| Ametrine Carrot | `pureores:ametrine_carrot` | Golden Carrot | Common |
-| Chrysoberyl Carrot | `pureores:chrysoberyl_carrot` | Golden Carrot | Common |
-| Sapphire Carrot | `pureores:sapphire_carrot` | Golden Carrot | Common |
-| Black Diamond Carrot | `pureores:black_diamond_carrot` | Golden Carrot | Common |
-| Lonsdaleite Carrot | `pureores:lonsdaleite_carrot` | Golden Carrot | Common |
+All eight use Minecraft's Golden Apple food component and carry `Rare` rarity. Same nutrition, same Absorption and Regeneration as a vanilla golden apple. The gem changes the recipe and the texture, not the effect.
 
-### Mineral carrot behavior
+## Gem carrots
 
-Because these items use Minecraft's Golden Carrot food component, they provide the same food value as a vanilla Golden Carrot.
+Eight carrots, one per mineral, each crafted from eight dusts around a vanilla carrot.
 
-They do not define additional custom status effects in `ModItems.java`.
+All eight use Minecraft's Golden Carrot food component at default rarity. Same nutrition as a vanilla golden carrot, no status effects.
 
-## Ingredients
-
-Pure Ores adds two types of mineral crafting ingredients:
-
-1. Refined mineral items
-2. Mineral dusts
-
-These items are used in recipes for tools, weapons, armor, food, blocks, and other mineral-related content.
-
-## Refined minerals
-
-| Item | Registry name |
-|---|---|
-| Moonstone | `pureores:moonstone` |
-| Fire Opal | `pureores:fire_opal` |
-| Jadeite | `pureores:jadeite` |
-| Ametrine | `pureores:ametrine` |
-| Chrysoberyl | `pureores:chrysoberyl` |
-| Sapphire | `pureores:sapphire` |
-| Black Diamond | `pureores:black_diamond` |
-| Lonsdaleite | `pureores:lonsdaleite` |
-
-These items are also used as the repair ingredients for their corresponding tool materials and armor materials.
-
-## Mineral dusts
-
-| Item | Registry name |
-|---|---|
-| Moonstone Dust | `pureores:moonstone_dust` |
-| Fire Opal Dust | `pureores:fire_opal_dust` |
-| Jadeite Dust | `pureores:jadeite_dust` |
-| Ametrine Dust | `pureores:ametrine_dust` |
-| Chrysoberyl Dust | `pureores:chrysoberyl_dust` |
-| Sapphire Dust | `pureores:sapphire_dust` |
-| Black Diamond Dust | `pureores:black_diamond_dust` |
-| Lonsdaleite Dust | `pureores:lonsdaleite_dust` |
-
-Dusts are separate items from the refined mineral items. Their exact uses depend on the recipes included with the current version of Pure Ores.
-
-## Item summary
-
-| Category | Number of items | Details |
-|---|---:|---|
-| Mineral apples | 8 | Golden Apple food component; Rare rarity |
-| Mineral carrots | 8 | Golden Carrot food component |
-| Refined minerals | 8 | Crafting and repair ingredients |
-| Mineral dusts | 8 | Processing and crafting ingredients |
-| **Total** | **32** | Miscellaneous items registered by the mod |
-
-## Recipes
-
-The exact recipes for these items may vary by release. Use the in-game recipe book or a recipe-viewer mod to inspect:
-
-- Crafting recipes
-- Smelting recipes
-- Blasting recipes
-- Item uses
-- Tool and armor repair uses
-- Food recipes
-- Dust-processing recipes
-
-The item registration code establishes the items and their food properties, while the recipe data determines how they are obtained and used.
+The apple/carrot split mirrors vanilla's own: apples carry effects, carrots carry plain nutrition. In Pure Ores, each mineral's identity is established by its gear, blocks, and glass — the food follows that naming rather than inventing a separate effect per mineral.
