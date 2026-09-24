@@ -10,17 +10,7 @@ The mod is intended to be used alongside my other micro-mods, allowing you to cu
 
 Each mineral set provides a full suite of tools (sword, pickaxe, axe, shovel, hoe). The table below places **all vanilla tool materials and all Pure Ores tool materials on a single progression line** so you can see exactly where each modded set sits relative to the tools you already know.
 
-### How to Read "Mining Level"
-
-Mining level determines **which blocks a pickaxe can successfully drop**. It works on a tier system, and each tier can mine everything the tiers below it can mine:
-
-| Mining Level | Can mine… | Cannot mine… |
-|---|---|---|
-| **Wood** | Stone, coal ore, and other wood-tier blocks | Iron ore and anything higher |
-| **Stone** | Iron ore, copper ore, lapis lazuli ore, etc. | Gold ore, diamond ore, redstone ore, emerald ore |
-| **Iron** | Gold ore, diamond ore, redstone ore, emerald ore (the "iron-level blocks") | Obsidian, ancient debris (the "diamond-level blocks") |
-| **Diamond** | Obsidian, ancient debris, and everything below | — (top vanilla tier) |
-| **Netherite** | Everything a diamond pickaxe can mine | — (functionally identical to Diamond in vanilla) |
+Mining level determines which blocks a pickaxe can successfully drop. For a full explanation of how mining levels work and which blocks each tier can mine, see the [Minecraft Wiki's Tiers page](https://minecraft.wiki/w/Tiers#Mining_level).
 
 ### Full Progression Table
 
@@ -28,19 +18,19 @@ Mining level determines **which blocks a pickaxe can successfully drop**. It wor
 
 | Tool Set | Mining Level | Durability | Mining Speed | Attack Damage | Enchantability | Repair Material |
 |---|---|---|---|---|---|---|
-| **Wooden** | — | 59 | 2.0 | 0.0 | 15 | Planks |
-| **Golden** | — | 32 | 12.0 | 0.0 | 22 | Gold Ingot |
-| **Stone** | — | 131 | 4.0 | 1.0 | 5 | Cobblestone |
-| **Iron** | — | 250 | 6.0 | 2.0 | 14 | Iron Ingot |
+| **Wooden** | Wood | 59 | 2.0 | 0.0 | 15 | Planks |
+| **Golden** | Wood | 32 | 12.0 | 0.0 | 22 | Gold Ingot |
+| **Stone** | Stone | 131 | 4.0 | 1.0 | 5 | Cobblestone |
+| **Iron** | Iron | 250 | 6.0 | 2.0 | 14 | Iron Ingot |
 | Moonstone | Iron | 419 | 6.0 | 2.2 | 16 | Moonstone |
 | Fire Opal | Iron | 521 | 6.0 | 2.4 | 12 | Fire Opal |
 | Jadeite | Iron | 636 | 7.0 | 2.4 | 18 | Jadeite |
 | Ametrine | Iron | 762 | 8.0 | 2.6 | 22 | Ametrine |
 | Chrysoberyl | Iron | 899 | 7.0 | 2.6 | 22 | Chrysoberyl |
 | Sapphire | Iron | 1204 | 8.0 | 2.8 | 14 | Sapphire |
-| **Diamond** | — | 1561 | 8.0 | 3.0 | 10 | Diamond |
+| **Diamond** | Diamond | 1561 | 8.0 | 3.0 | 10 | Diamond |
 | Black Diamond | Diamond | 1786 | 10.0 | 3.6 | 12 | Black Diamond |
-| **Netherite** | — | 2031 | 9.0 | 4.0 | 15 | Netherite Ingot |
+| **Netherite** | Netherite | 2031 | 9.0 | 4.0 | 15 | Netherite Ingot |
 | Lonsdaleite | Netherite | 2467 | 14.0 | 4.4 | 25 | Lonsdaleite |
 
 *Attack Damage shown is the tool material's attack-damage attribute (added on top of the base weapon damage). Vanilla reference values for the material bonus are Wood 0.0, Gold 0.0, Stone 1.0, Iron 2.0, Diamond 3.0, Netherite 4.0.*
@@ -50,7 +40,7 @@ Mining level determines **which blocks a pickaxe can successfully drop**. It wor
 - **Moonstone:** Slightly more durable than iron (419 vs. 250) with a touch more attack damage and the same mining speed. Enchantability 16 makes it a good early enchanting target.
 - **Fire Opal:** Between iron and diamond in durability. Lower enchantability (12) means fewer enchantment options, but the base stats are respectable.
 - **Jadeite:** Higher durability (636) and faster mining (7.0) than iron, with excellent enchantability (18).
-- **Ametrine:** The best of the iron-tier sets. Durability (762) and speed (8.0) match diamond, and enchantability is a massive 22.
+- **Ametrine:** The best of the iron-tier sets. Mining speed (8.0) matches diamond, durability (762) is well above iron, and enchantability is a massive 22.
 - **Chrysoberyl:** Similar to Ametrine with slightly lower mining speed (7.0) but the same 22 enchantability.
 - **Sapphire:** The bridge between iron and diamond tiers. Durability (1204) is lower than diamond, but mining speed (8.0) and attack damage (2.8) are competitive, and enchantability (14) beats diamond's 10.
 - **Black Diamond:** A true diamond-tier set and then some. Durability (1786), mining speed (10.0), and attack damage (3.6) all beat vanilla diamond. The trade-off is lower enchantability (12).
@@ -70,7 +60,7 @@ All ore generation is handled through world generation, and each mineral has a s
 | **Ametrine** | End | 48 to 72 | 4 | Only found in the End. |
 | **Chrysoberyl** | Overworld | -40 to 20 | 37 | Deepslate level. |
 | **Sapphire** | Overworld | -50 to 0 | 4 | Rare-ish, deep underground. |
-| **Black Diamond** | Overworld | -64 to -40 | 50 | Extremely deep, near bedrock. Can be found near gravel deposits, only. Despite the high vein count, the narrow Y-range makes it challenging. |
+| **Black Diamond** | Overworld | -64 to -40 | 50 | Extremely deep, near bedrock. Found exclusively near gravel deposits. Despite the high vein count, the narrow Y-range makes it challenging. |
 | **Lonsdaleite** | Overworld (Surface) | World Surface | Rarity: 280 | **Meteorite.** Not a traditional ore — spawns as a rare surface meteorite structure. Rarity 280 means roughly 1 in 280 chunks contains a meteorite. |
 
 **Additional Ores (no tool set):**
@@ -102,7 +92,7 @@ Each of the 8 minerals also provides a full armor set (helmet, chestplate, leggi
 
 **Takeaways:**
 - Moonstone through Chrysoberyl are iron-armor equivalents with progressively better toughness and enchantability.
-- Sapphire sits just below diamond armor, with better leggings (6 vs. 6 — tied) and enchantability but lower toughness.
+- Sapphire sits just below diamond armor, with better enchantability but lower toughness.
 - Black Diamond edges out diamond armor with higher toughness and a point of knockback resistance.
 - Lonsdaleite is strictly superior to netherite armor: +1 helmet, +1 boots, +0.4 toughness, +0.1 knockback resistance, and +10 enchantability.
 
