@@ -40,9 +40,9 @@ Mining level determines which blocks a pickaxe can successfully drop. For a full
 - **Moonstone:** Slightly more durable than iron (419 vs. 250) with a touch more attack damage and the same mining speed. Enchantability 16 makes it a good early enchanting target.
 - **Fire Opal:** Between iron and diamond in durability. Lower enchantability (12) means fewer enchantment options, but the base stats are respectable.
 - **Jadeite:** Higher durability (636) and faster mining (7.0) than iron, with excellent enchantability (18).
-- **Ametrine:** The best of the iron-tier sets. Mining speed (8.0) matches diamond, durability (762) is well above iron, and enchantability is a massive 22.
+- **Ametrine:** Mining speed (8.0) matches diamond, durability (762) is well above iron, and enchantability is a massive 22.
 - **Chrysoberyl:** Similar to Ametrine with slightly lower mining speed (7.0) but the same 22 enchantability.
-- **Sapphire:** The bridge between iron and diamond tiers. Durability (1204) is lower than diamond, but mining speed (8.0) and attack damage (2.8) are competitive, and enchantability (14) beats diamond's 10.
+- **Sapphire:** The strongest of the iron-level sets. Durability (1204) is lower than diamond, but mining speed (8.0) and attack damage (2.8) are competitive, and enchantability (14) beats diamond's 10.
 - **Black Diamond:** A true diamond-tier set and then some. Durability (1786), mining speed (10.0), and attack damage (3.6) all beat vanilla diamond. The trade-off is lower enchantability (12).
 - **Lonsdaleite:** The endgame set. It surpasses Netherite in **every single stat**: durability (2467 vs. 2031), mining speed (14.0 vs. 9.0), attack damage (4.4 vs. 4.0), and enchantability (25 vs. 15).
 
