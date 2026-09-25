@@ -8,10 +8,10 @@ Each ore-generation gamerule controls the approximate percentage chance that an 
 
 | Value | Meaning |
 |---:|---|
-| `100` | Every attempt proceeds |
-| `50` | Approximately half of attempts proceed |
-| `25` | Approximately one quarter of attempts proceed |
-| `0` | No attempts proceed |
+| `100` | Every attempt succeeds |
+| `50` | Approximately half of attempts succeed |
+| `25` | Approximately one quarter of attempts succeed |
+| `0` | No attempts succeed |
 
 The final amount of ore generated can vary depending on terrain and replacement conditions.
 
