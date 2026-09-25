@@ -6,7 +6,7 @@ Pure Ores adds mineral blocks, decorative stones, glass, frosted glass, and mult
 
 ### Serpentinite
 
-Serpentinite is an Overworld decorative stone that generates between Y -20 and Y 40.
+Serpentinite is an Overworld decorative stone that generates between Y 40 and Y -20.
 
 Available variants include:
 
@@ -19,7 +19,7 @@ Available variants include:
 
 ### Mica Schist
 
-Mica Schist is an Overworld decorative stone that generates between Y -40 and Y 20.
+Mica Schist is an Overworld decorative stone that generates between Y 20 and Y -40.
 
 Available variants include:
 
@@ -29,8 +29,6 @@ Available variants include:
 - Stairs
 - Slabs
 - Walls
-
-Mica Schist is also the replacement target for Chrysoberyl ore generation.
 
 ## Mineral blocks
 
